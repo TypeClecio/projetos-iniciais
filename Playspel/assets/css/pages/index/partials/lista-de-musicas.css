@@ -1,0 +1,110 @@
+/* LISTA COM TODAS AS MÚSICAS */
+
+article#lista-de-faixas {
+  z-index: 3;
+  top: 0px;
+  left: 150px;
+  width: 400px;
+  height: 100vh;
+  padding: 20px;
+  position: absolute;
+  border-radius: 0 20px 20px 0;
+  background-color: var(--branco); /* TROCAR A COR DE FUNDO */
+}
+
+/* ==> ARTIGO DE ALBUNS DE MÚSICAS
+---------------------------------------------------------------------------------------------------------------------------- */
+
+section#album-de-faixas {
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+h5#titulo-secao-de-faixas {
+  font-size: 2em;
+  color: var(--cor1);
+  font-family: var(--fonte1);
+}
+
+/* ==> MÚSICAS DISPONÍVEIS
+---------------------------------------------------------------------------------------------------------------------------- */
+
+ul#faixas-disponiveis {
+  gap: 20px;
+  width: 100%;
+  display: flex;
+  list-style: none;
+  position: relative;
+  flex-direction: column;
+}
+
+/* ==> CADA MÚSICA
+---------------------------------------------------------------------------------------------------------------------------- */
+
+li.faixa-na-lista {
+  gap: 10px;
+  display: flex;
+  max-width: 100%;
+  max-height: 100px;
+  position: relative;
+  flex-direction: row;
+}
+
+img.capa-da-faixa {
+  height: 80px;
+  flex-grow: 1;
+  max-width: 120px;
+  min-width: 120px;
+  align-self: center;
+  border-radius: 10px;
+}
+
+/* INFORMAÇÕES DE CADA FAIXA */
+div.informacoes-da-faixa {
+  gap: 5px;
+  flex-grow: 4;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+div.informacoes-da-faixa::-webkit-scrollbar {
+  width: 5px;
+  background-color: transparent;
+}
+
+div.informacoes-da-faixa::-webkit-scrollbar-thumb {
+  background-color: #1c274c;
+}
+
+h6.nome-da-faixa {
+  font-size: 24px;
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  color: var(--branco);
+  text-overflow: ellipsis;
+  font-family: "Diphylleia";
+  text-shadow: 0 0 1px var(--preto);
+}
+
+/* BOTÃO PARA EXECUTAR */
+button.executar-faixa {
+  padding: 5px 0;
+  font-weight: bolder;
+  border-radius: 15px;
+  color: var(--azul-escuro);
+  transition: all 350ms ease;
+  background-color: #00fd8f;
+  border: 1px solid #00fd8f;
+  font-family: "Open Sans", sans-serif;
+}
+
+button.executar-faixa:hover {
+  color: #00fd8f;
+  border: 1px solid #00fd8f;
+  background-color: transparent;
+}

@@ -1,0 +1,2 @@
+1 - A agenda da página player fica ON para sempre
+ - Não sincroniza nunca

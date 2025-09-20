@@ -1,0 +1,232 @@
+@import url("./desktop.css");
+@import url("./mobile.css");
+
+body {
+  width: 100vw;
+
+  gap: 2rem;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+
+  background-color: var(--bottom);
+}
+
+/* Conteúdo */
+
+/*! Container principal */
+#content {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/*! Cabeçalho */
+header {
+  min-width: 100%;
+
+  gap: 3rem;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+#store-banner {
+  width: 100%;
+
+  text-align: center;
+
+  object-fit: cover;
+  border-radius: .8rem;
+  object-position: center;
+  background-color: var(--container);
+  box-shadow: 0 .4rem .6rem var(--shadow);
+}
+
+#store-data {
+  gap: 2rem;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+#store-logo {
+  width: 12rem;
+  height: 12rem;
+
+  line-height: 12rem;
+  text-align: center;
+
+  border-radius: 50%;
+  background-color: var(--container);
+  box-shadow: 0 .4rem .6rem var(--shadow);
+}
+
+#store-more-information {
+  gap: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+#store-brand {
+  gap: .5rem;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+#store-name {
+  font-size: 2.4rem;
+  font-weight: bold;
+}
+
+#store-slogan {
+  font-size: 1.6rem;
+  color: var(--text2);
+}
+
+#store-description {
+  max-width: 80rem;
+
+  line-height: 1;
+  font-size: 1.4rem;
+  color: var(--text2);
+}
+
+/*! Corpo */
+main {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+/*! Categorias */
+nav {
+  width: 100%;
+}
+
+#all-categories {
+  width: 100%;
+  overflow-x: auto;
+
+  gap: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+#all-categories button {
+  cursor: pointer;
+  overflow: hidden;
+  font-size: 1.4rem;
+
+  border: .1 solid var(--border);
+  box-shadow: 0 .1rem .2rem var(--shadow);
+  transition: background-color 300ms ease;
+}
+
+.button-in-unselected-category {
+  color: var(--text4);
+  background-color: var(--container);
+}
+
+.button-in-selected-category {
+  color: var(--text);
+  background-color: var(--container3);
+}
+
+.button-in-unselected-category:hover {
+  color: var(--text);
+  background-color: var(--container3);
+}
+
+/*! Produtos */
+#all-products {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  gap: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  border: .1rem solid var(--border);
+  background-color: var(--container);
+}
+
+.product-card:hover {
+  transform: translateY(-0.5rem);
+  box-shadow: 0 .4rem 1rem rgba(0, 0, 0, 0.2);
+}
+
+.product-image {
+  width: 100%;
+  min-height: 15rem;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+.product-content {
+  gap: 1.2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-button {
+  padding: 1rem;
+
+  font-size: 1.4rem;
+  color: var(--text);
+  border-radius: .8rem;
+  background-color: var(--container3);
+  transition: background-color 300ms ease;
+}
+
+.product-button:hover {
+  background-color: var(--container4);
+}
+
+/* Rodapé */
+
+footer {
+  min-width: 100vw;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 2rem;
+  background-color: var(--container);
+}
+
+div#copy {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+div#copy p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 2rem;
+}
+
+div#copy p img {
+  width: 3rem;
+  height: 3rem;
+
+  user-select: none;
+  pointer-events: none;
+}
+
+div#copy p a {
+  color: var(--container3);
+}
+
+div#copy p a:visited {
+  color: var(--container3);
+}

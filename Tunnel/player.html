@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tunnel | Reproduzir mídia</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="/assets/css/pages/player/player.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <iframe
+        src="/assets/components/header/header.html"
+        frameborder="0"
+      ></iframe>
+    </header>
+
+    <main>
+      <section id="video">
+        <iframe
+          src="https://www.youtube.com/embed/xFxvRgoQJBM"
+          id="player"
+          frameborder="0"
+          allowfullscreen
+        ></iframe>
+
+        <h2 id="title-media">...</h2>
+
+        <p id="description-media">
+          <span>...</span>
+          <span>...</span>
+        </p>
+      </section>
+
+      <section id="additional-functions">
+        <h3>Proximo departamento</h3>
+
+        <div id="next-department">
+          <a class="access-link">
+            <p id="department">Departamento</p>
+
+            <div id="songs-information">
+              <img
+                id="music-cover"
+                src="./assets/img/global/svg/error/corrupt-file.svg"
+                alt="capa da musica"
+              />
+
+              <div id="information">
+                <h3>Nome da música</h3>
+
+                <span>Tipo</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <script src="/assets/js/pages/player/player.js" type="module"></script>
+  </body>
+</html>

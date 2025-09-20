@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100px;
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  font-weight: bolder;
+  font-family: sans-serif;
+  background-color: #a81718;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  color: white;
+  position: relative;
+}
+
+ul {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+li {
+  height: 33%;
+}
+
+#conteudo {
+  width: 1200px;
+  display: flex;
+  margin: 0 auto;
+  align-items: center;
+  justify-content: center;
+}
+
+#texto {
+  width: 40%;
+  overflow: hidden;
+  border-right: 4px solid white;
+}
+
+#texto:before {
+  z-index: -1;
+  /* content: ''; */
+  left: 15px;
+  width: 300px;
+  height: 300px;
+  position: absolute;
+  border-radius: 100%;
+  box-shadow: 0 0 200px white;
+  background-color: #ffffff5e;
+}
+
+#texto p {
+  height: 300px;
+  display: flex;
+  font-size: 34px;
+  padding: 0 60px;
+  text-align: right;
+  line-height: 33px;
+  align-items: center;
+  letter-spacing: -1px;
+}
+
+#album {
+  width: 60%;
+  padding: 0 30px;
+}
+
+#imagens {
+  display: flex;
+}
+
+.coracao {
+  height: 70px;
+}
+
+img.coracao:first-child {
+    translate: 55px 210px;
+    transform: rotateZ(230deg);
+    animation: piscar 2s ease-out infinite;
+}
+
+img.coracao:last-child {
+  translate: -54px 34px;
+  transform: rotateZ(45deg);
+  animation: piscar 2s ease-out infinite;
+}
+
+@keyframes piscar {
+  0% {
+    opacity: 0.5;
+  } 50% {
+    opacity: 1;
+  } 100% {
+    opacity: 0.5;
+  }
+}
+
+.mae {
+  width: 400px;
+  animation: aumenta 2s ease-out infinite;
+}
+
+@keyframes aumenta {
+  0% {
+    scale: 1;
+  } 50% {
+    scale: 1.2;
+  } 100% {
+    scale: 1;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

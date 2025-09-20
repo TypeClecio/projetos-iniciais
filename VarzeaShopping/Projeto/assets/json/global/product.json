@@ -1,0 +1,33 @@
+{
+  "productId": "",
+  "storeId": "",
+  "page": {
+    "visitors": 1,
+    "interested": 1
+  },
+  "features": {
+    "title": "",
+    "price": 1,
+    "conditions": "",
+    "category": "",
+    "in_stock": true,
+    "location": {
+      "city": "",
+      "fu": ""
+    }
+  },
+  "images": {
+    "main": "",
+    "others": []
+  },
+  "specifications": [
+    {
+      "attribute": "",
+      "value": ""
+    }
+  ],
+  "contact": {
+    "whatsapp_number": "",
+    "message": "Olá!\nEstou interessado neste produto\n"
+  }
+}

@@ -1,0 +1,2 @@
+cd assets/json/global
+npx json-server data.json

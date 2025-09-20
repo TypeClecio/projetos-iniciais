@@ -1,0 +1,39 @@
+section#resumo-pagina {
+  padding: 2rem;
+
+  gap: 2rem;
+  display: flex;
+  flex-direction: column;
+
+  border-radius: 1rem;
+  background: linear-gradient(127deg, var(--third), var(--second));
+}
+
+div.conteudo-bilhete {
+  gap: 0.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+div#mais-info-bilhete {
+  gap: 4rem;
+  flex-direction: row;
+}
+
+div.mais-info-bilhete {
+  gap: 0.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+p.titulo-conteudo-bilhete {
+  color: #0e151c;
+  font-size: 1.4rem;
+}
+
+span#total-bilhetes,
+span#restantes-bilhetes,
+span#vendidos-bilhetes {
+  font-size: 2.4rem;
+  color: var(--text);
+}

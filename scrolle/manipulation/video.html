@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <video
+      id="video"
+      style="box-shadow: 0 0 5px black; border-radius: 10px;"
+    >
+      <source src="./2574_av1.mp4" type="video/mp4">
+      Não suportado
+    </video>
+    <input id="barra" type="range" min="0" max="100" value="0" />
+    <h1 id="minutos">00</h1>
+
+    <script>
+      window.onload = () => {
+        video.ontimeupdate = () => {
+          const total = video.duration;
+          const atual = video.currentTime;
+          const porcentagem = (atual / total) * 100;
+          barra.value = porcentagem;
+          minutos.innerText = parseInt(video.currentTime);
+        }
+
+        barra.oninput = () => {
+          const total = video.duration;
+          const atual = barra.value;
+          const ir = (atual / 100) * total;
+          video.currentTime = ir;
+        }
+
+        video.onclick = () => {
+          if (video.paused) {
+            video.play();
+          } else {
+            video.pause();
+          }
+        };
+      };
+    </script>
+  </body>
+</html>

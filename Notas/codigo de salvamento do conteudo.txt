@@ -1,0 +1,31 @@
+// Salvar 
+let ids = [];
+                for (const x of blocoInteiro) {
+                  ids.push(x.id);
+                }
+                numero = ids.indexOf(objeto.id);
+              
+                if (isNaN(conteudoNotas[0]) === false) {
+                  conteudoNotas[0] = ids.length;
+                } else {
+                  conteudoNotas.push(ids.length);
+                }
+
+                conteudoNotas[numero + 1] = digitando.target.value;
+                localStorage.setItem('conteudoNotas', JSON.stringify(conteudoNotas));
+
+// Carregar
+let i = 0;
+      for (const x of blocoInteiro) {
+        x.style.zIndex = 1;
+
+        i++;
+        x.children[2].value = conteudoNotas[i];
+        if (x.children[2].value === 'undefined') {
+          x.children[2].value = '';
+        }
+      }
+      
+      if (i == conteudoNotas[0] || conteudoNotas[0] === undefined) {
+        conteudo = false;
+      }

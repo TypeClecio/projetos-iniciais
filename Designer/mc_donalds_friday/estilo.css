@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Lexend Deca';
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  margin: 0 auto;
+  position: absolute;
+  align-items: center;
+  background: #232428;
+  justify-content: center;
+}
+
+#contem {
+  display: flex;
+  cursor: default;
+  align-items: center;
+  flex-direction: column;
+}
+
+#contem::before {
+  z-index: 1;
+  content: '';
+  width: 10px;
+  height: 10px;
+  display: block;
+  position: absolute;
+  border-radius: 1px;
+  background: #f9c148;
+  translate: -160px 320px;
+  transform: rotateZ(45deg);
+  animation: pisca 2s linear infinite;
+}
+
+@keyframes pisca {
+  0% {
+    opacity: 1;
+  } 50% {
+    opacity: 0.5;
+  } 100% {
+    opacity: 1;
+  }
+}
+
+#contem::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  display: block;
+  position: absolute;
+  border-radius: 1px;
+  background: #f9c148;
+  translate: 165px 180px;
+  transform: rotateZ(45deg);
+  animation: pisca 2s linear infinite;
+}
+
+#contem:hover img {
+  transform: scale(1.05);
+}
+
+#contem div {
+  z-index: 1;
+  color: white;
+  font-size: 60px;
+  text-align: center;
+  font-weight: bolder;
+  letter-spacing: -5px;
+}
+
+#vem {
+  display: block;
+  margin-bottom: -20px;
+}
+
+.cor {
+  color: #fac33a;
+}
+
+img {
+  width: 400px;
+  translate: 0 -70px;
+  border-radius: 100% 100% 0 0;
+  transition: 0.4s ease-in-out;
+  border-bottom: 3px solid rgb(249 193 72 / 60%);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

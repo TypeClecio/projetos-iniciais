@@ -1,0 +1,118 @@
+dialog#dialog-changes {
+  top: 0;
+  left: 0;
+  z-index: 9;
+  position: fixed;
+
+  width: 100vw;
+  height: 100vh;
+  padding: 3rem;
+
+  gap: 5rem;
+  flex-direction: column;
+  align-items: flex-start;
+
+  color: var(--text);
+  backdrop-filter: blur(1.2px);
+  background-color: #0e151c;
+}
+
+dialog#dialog-changes p {
+  font-size: 1.8rem;
+}
+
+button#close-dialog {
+  padding: 1rem 2rem;
+
+  font-size: 1.8rem;
+  border-radius: 0.8rem;
+  background-color: var(--second);
+}
+
+div#content-dialog {
+  width: 100%;
+
+  gap: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+div#information-buyer,
+div#tickets-purchased,
+div#change-payment {
+  gap: 0.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+input#name {
+  width: 100%;
+  padding: 1rem 2rem;
+
+  font-size: 1.8rem;
+  border-radius: 0.8rem;
+  text-transform: capitalize;
+  background-color: var(--light);
+}
+
+ul#tickets-list {
+  gap: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+ul#tickets-list li {
+  height: 3rem;
+  min-width: 4rem;
+
+  color: #0e151c;
+  line-height: 3rem;
+  text-align: center;
+  border-radius: 0.8rem;
+  background-color: var(--light);
+}
+
+div#payment-buttons {
+  gap: 2rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+div#payment-buttons button {
+  width: 50%;
+  height: 4rem;
+
+  font-size: 1.6rem;
+  border-radius: 0.5rem;
+  background-color: var(--light);
+}
+
+div#delete-sale {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+div#delete-sale button {
+  width: 15rem;
+  height: 3.5rem;
+
+  font-weight: 600;
+  font-size: 1.6rem;
+  border-radius: 1.5rem;
+  background-color: var(--light);
+}
+
+.delete-selected {
+  background-color: var(--second) !important;
+}
+
+button#complete-changes {
+  width: 100%;
+  padding: 2rem;
+
+  font-size: 1.6rem;
+  color: var(--text);
+  border-radius: 0.4rem;
+  background: var(--third);
+}

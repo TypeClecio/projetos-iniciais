@@ -1,0 +1,5 @@
+main {
+  gap: 5rem;
+  display: flex;
+  flex-direction: column;
+}

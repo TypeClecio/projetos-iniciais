@@ -1,0 +1,335 @@
+@import url("./desktop.css");
+@import url("./mobile.css");
+
+body {
+  display: flex;
+  flex-direction: column;
+
+  background-color: var(--bottom);
+}
+
+/*
+  Cabeçalho
+*/
+
+header {
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(to bottom, var(--container3), var(--bottom));
+}
+
+ul#featured-list {
+  width: 100%;
+
+  display: flex;
+  overflow-x: auto;
+}
+
+li.featured-item {
+  display: flex;
+
+  border-radius: .8rem;
+  background: var(--container);
+  border: .1rem solid var(--border);
+  box-shadow: 0 .4rem .6rem var(--shadow);
+}
+
+/*
+  Corpo
+*/
+
+main {
+  width: 100vw;
+  min-height: 100vh;
+
+  gap: 0.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+article#body-of-the-page {
+  display: flex;
+  flex-direction: column;
+}
+
+/*
+  Lojas
+*/
+
+div#section-description {
+  gap: 2rem;
+  flex-direction: row;
+  align-items: center;
+
+  color: var(--text);
+  background: linear-gradient(to right, var(--container3), var(--container4));
+}
+
+.view {
+  display: flex;
+}
+
+.no-view {
+  display: none;
+}
+
+img#icon-store-front {
+  width: 5rem;
+  height: 5rem;
+  color: var(--text);
+}
+
+div#description-content {
+  gap: .2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+div#description-content a {
+  display: b;
+}
+
+p#description-city {
+  color: #081b34;
+  font-size: 1.4rem;
+  text-decoration: underline;
+  
+  cursor: pointer;
+}
+
+ul#sectors {
+  min-height: 100vh;
+  justify-content: center;
+}
+
+li.item-no-store {
+  gap: 1rem;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+
+  transform: translateY(-20rem);
+}
+
+i.fa-magnifying-glass {
+  color: #888;
+  font-size: 4rem;
+}
+
+p#no-store {
+  max-width: 40rem;
+
+  line-height: 1;
+  font-size: 2rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+li.sectors {
+  display: flex;
+  flex-direction: column;
+}
+
+h3#no-store {
+  font-weight: 500;
+  text-align: center;
+}
+
+h3.sector-title {
+  text-transform: capitalize;
+}
+
+li.store-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  cursor: default;
+
+  overflow: hidden;
+  border-radius: .8rem;
+  background: var(--container);
+  border: .1rem solid var(--border);
+  box-shadow: 0 .4rem .6rem var(--shadow);
+}
+
+li.store-card img {
+  background: linear-gradient(125deg, var(--container3), var(--container4));
+}
+
+div.store-footer {
+  display: flex;
+  background-color: #eee;
+  border-top: 0.2rem solid #eee;
+}
+
+div.store-footer a {
+  font-size: 1.6rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+div.store-footer a:hover {
+  color: var(--container4);
+}
+
+/*
+  Sugestões
+*/
+
+section#form {
+  background: linear-gradient(125deg, var(--container3), var(--container4));
+}
+
+form#suggestion-form {
+  gap: 1rem;
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+  padding: 3rem 2rem;
+}
+
+h3.form-title {
+  margin-bottom: 2rem;
+  
+  line-height: 1;
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+fieldset#f-fields {
+  gap: 2rem;
+  display: flex;
+  flex-direction: column;
+
+  padding: 2rem;
+  
+  color: var(--text);
+  border-radius: .8rem;
+  border: .15rem solid var(--bottom);
+}
+
+fieldset#f-fields label {
+  gap: .5rem;
+  display: flex;
+  flex-direction: column;
+
+  line-height: 1;
+  font-size: 1.6rem;
+}
+
+fieldset#f-fields input {
+  width: 100%;
+  height: 4rem;
+  padding: 1rem 1.5rem;
+
+  font-size: 1.6rem;
+  border-radius: .8rem;
+  background-color: var(--bottom);
+}
+
+fieldset#f-fields textarea {
+  height: 10rem;
+  padding: 1.5rem;
+
+  font-size: 1.6rem;
+  border-radius: .8rem;
+}
+
+button#f-submit {
+  width: 100%;
+  height: 4.5rem;
+
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: var(--text);
+  border-radius: .8rem;
+  background-color: #002b59;
+}
+
+/*
+  Rodapé
+*/
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 2rem;
+  background-color: var(--container);
+}
+
+div#copy {
+  display: flex;
+}
+
+div#copy p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+div#copy p img {
+  width: 3rem;
+  height: 3rem;
+
+  user-select: none;
+  pointer-events: none;
+}
+
+div#copy p a {
+  color: var(--container3);
+}
+
+div#copy p a:visited {
+  color: var(--container3);
+}
+
+/*
+  Modal com mapa da cidade
+*/
+
+dialog#mapa-city {
+  height: 70vh;
+
+  z-index: 9;
+  overflow: hidden;
+  position: absolute;
+
+  border: none;
+  border-radius: .8rem;
+  box-shadow: 0 .4rem .6rem var(--shadow);
+}
+
+dialog#mapa-city::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(.1rem);
+}
+
+dialog#mapa-city div {
+  display: flex;
+  flex-direction: column;
+}
+
+dialog#mapa-city div iframe {
+  width: 100%;
+  min-height: calc(70vh - 6rem);
+}
+
+button#close-mapa-city {
+  width: 15rem;
+  height: 4rem;
+  align-self: flex-end;
+
+  margin: 1rem;
+
+  color: var(--text);
+  font-size: 1.8rem;
+  background-color: #ff1e1e;
+}

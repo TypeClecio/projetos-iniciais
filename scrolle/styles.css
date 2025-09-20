@@ -1,0 +1,127 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  font-family: "Poppins";
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  /* overflow: hidden; */
+  position: absolute;
+  align-items: center;
+  background: #232428;
+  justify-content: center;
+}
+
+main {
+  gap: 30px;
+  display: flex;
+  align-items: flex-end;
+}
+
+#controles {
+  width: 100px;
+  display: flex;
+  height: 500px;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#controles button {
+  width: 50px;
+  border: none;
+  height: 100px;
+  font-size: 25px;
+  color: #ffffff;
+  cursor: pointer;
+  background-color: transparent;
+}
+
+#controles span {
+  font-size: 20px;
+  color: #ffffff;
+}
+
+#info {
+  gap: 10px;
+  display: flex;
+  color: #ffffff;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#info i {
+  cursor: pointer;
+  font-size: 20px;
+  transition: all 350ms ease;
+}
+
+#info i:hover {
+  scale: 1.2;
+}
+
+.salvado {
+  color: #f9873d;
+}
+
+#telao {
+  gap: 0px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  border-radius: 20px;
+  flex-direction: column;
+  border: 1px solid #FF5722;
+  justify-content: space-between;
+}
+
+#telao h1 {
+  width: 100%;
+  font-size: 25px;
+  color: #ffffff;
+  text-align: start;
+  position: absolute;
+  padding: 10px 20px;
+  background: #00000090;
+}
+
+#telao video {
+  padding: 3px;
+  height: 90vh;
+  width: 510px;
+  border-radius: 20px;
+}
+
+#listaSalvos {
+  width: 200px;
+  position: relative;
+  align-self: flex-start;
+}
+
+#listaSalvos h2 {
+  color: #ffffff;
+}
+
+#listaSalvos button {
+  width: 100%;
+  height: 50px;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: #ffffff;
+  background: transparent;
+  transition: all 350ms ease;
+}
+
+#listaSalvos button:hover {
+  scale: 0.97;
+  color: #f9873d;
+}

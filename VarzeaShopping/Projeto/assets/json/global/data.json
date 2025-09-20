@@ -1,0 +1,187 @@
+{
+  "products": [
+    {
+      "productId": "m30z36na",
+      "page": {
+        "visitors": 1,
+        "interested": 1
+      },
+      "features": {
+        "title": "Otimo computador para trabalho, estudo. Custo benefício e tudo novo.",
+        "price": 1300,
+        "conditions": "seminovo",
+        "category": "informática",
+        "in_stock": true,
+        "location": {
+          "city": "várzea alegre",
+          "fu": "CE"
+        }
+      },
+      "images": {
+        "main": "https://firebasestorage.googleapis.com/v0/b/varzea-shopping.firebasestorage.app/o/Products%2FDesenvolvedor%2FComputador%2Fcomputador-frente1.png?alt=media&token=e012e0d3-d4d6-4237-8420-91a4b4fba0a9",
+        "others": [
+          "https://firebasestorage.googleapis.com/v0/b/varzea-shopping.firebasestorage.app/o/Products%2FDesenvolvedor%2FComputador%2Fcomputador-frente1.png?alt=media&token=e012e0d3-d4d6-4237-8420-91a4b4fba0a9",
+          "https://firebasestorage.googleapis.com/v0/b/varzea-shopping.firebasestorage.app/o/Products%2FDesenvolvedor%2FComputador%2Fcomputador-frente2.png?alt=media&token=c64c9ac0-0921-4434-8c9f-66e7cde61cd1",
+          "https://firebasestorage.googleapis.com/v0/b/varzea-shopping.firebasestorage.app/o/Products%2FDesenvolvedor%2FComputador%2Fcomputador-costas.png?alt=media&token=5c50faf1-5793-4577-a507-049fb626f0f7",
+          "https://firebasestorage.googleapis.com/v0/b/varzea-shopping.firebasestorage.app/o/Products%2FDesenvolvedor%2FComputador%2Fcomputador-parte-interior.png?alt=media&token=14fcae78-d06d-4b6e-811f-f41a294a8fad"
+        ]
+      },
+      "specifications": [
+        {
+          "attribute": "processador",
+          "value": "CORE I5 3° GERAÇÃO"
+        },
+        {
+          "attribute": "placa de video",
+          "value": "RX 550 4GB"
+        },
+        {
+          "attribute": "memória",
+          "value": "16GB DDR3"
+        },
+        {
+          "attribute": "armazenamento",
+          "value": "SSD 120GB & HD 500GB"
+        },
+        {
+          "attribute": "fonte",
+          "value": "500W"
+        },
+        {
+          "attribute": "gabinete",
+          "value": "ATX MT-34BK"
+        },
+        {
+          "attribute": "acompanha",
+          "value": "Mouse e Teclado"
+        }
+      ],
+      "contact": {
+        "whatsapp_number": "5588994899407",
+        "message": "Olá!\nEstou interessado neste produto\n"
+      }
+    }
+  ],
+  "stores": [
+    {
+      "storeId": "1",
+      "logoUrl": "https://via.placeholder.com/200x150?text=TechZone",
+      "name": "TechZone",
+      "description": "Soluções completas para informática e acessórios.",
+      "level": 0,
+      "category": "computing"
+    },
+    {
+      "storeId": "2",
+      "logoUrl": "https://via.placeholder.com/200x150?text=ByteShop",
+      "name": "ByteShop",
+      "description": "Especializada em componentes de alta performance.",
+      "level": 0,
+      "category": "computing"
+    },
+    {
+      "storeId": "3",
+      "logoUrl": "https://via.placeholder.com/200x150?text=GigaStore",
+      "name": "GigaStore",
+      "description": "Equipamentos de informática para todos os usos.",
+      "level": 0,
+      "category": "computing"
+    },
+    {
+      "storeId": "4",
+      "logoUrl": "https://via.placeholder.com/200x150?text=SmartBytes",
+      "name": "SmartBytes",
+      "description": "Tudo para seu setup gamer ou profissional.",
+      "level": 0,
+      "category": "computing"
+    },
+    {
+      "storeId": "5",
+      "logoUrl": "https://via.placeholder.com/200x150?text=InfoTech",
+      "name": "InfoTech",
+      "description": "Assistência e produtos para tecnologia de ponta.",
+      "level": 0,
+      "category": "computing"
+    },
+    {
+      "storeId": "6",
+      "logoUrl": "https://via.placeholder.com/200x150?text=StyleHub",
+      "name": "StyleHub",
+      "description": "A última tendência em moda para todas as ocasiões.",
+      "level": 0,
+      "category": "fashion"
+    },
+    {
+      "storeId": "7",
+      "logoUrl": "https://via.placeholder.com/200x150?text=ChicPoint",
+      "name": "ChicPoint",
+      "description": "Roupas elegantes e modernas para destacar seu estilo.",
+      "level": 0,
+      "category": "fashion"
+    },
+    {
+      "storeId": "8",
+      "logoUrl": "https://via.placeholder.com/200x150?text=FashionWave",
+      "name": "FashionWave",
+      "description": "Moda casual e sofisticada para o dia a dia.",
+      "level": 0,
+      "category": "fashion"
+    },
+    {
+      "storeId": "9",
+      "logoUrl": "https://via.placeholder.com/200x150?text=GlamBoutique",
+      "name": "GlamBoutique",
+      "description": "Roupas e acessórios que brilham em qualquer ocasião.",
+      "level": 0,
+      "category": "fashion"
+    },
+    {
+      "storeId": "10",
+      "logoUrl": "https://via.placeholder.com/200x150?text=UrbanWear",
+      "name": "UrbanWear",
+      "description": "Estilo urbano e contemporâneo para jovens antenados.",
+      "level": 0,
+      "category": "fashion"
+    },
+    {
+      "storeId": "11",
+      "logoUrl": "https://via.placeholder.com/200x150?text=BuildPro",
+      "name": "BuildPro",
+      "description": "Materiais de construção de alta qualidade para grandes projetos.",
+      "level": 0,
+      "category": "construction"
+    },
+    {
+      "storeId": "12",
+      "logoUrl": "https://via.placeholder.com/200x150?text=HomeFix",
+      "name": "HomeFix",
+      "description": "Tudo o que você precisa para reformas e reparos em casa.",
+      "level": 0,
+      "category": "construction"
+    },
+    {
+      "storeId": "13",
+      "logoUrl": "https://via.placeholder.com/200x150?text=SteelWorks",
+      "name": "SteelWorks",
+      "description": "Especialistas em estruturas metálicas e ferramentas.",
+      "level": 0,
+      "category": "construction"
+    },
+    {
+      "storeId": "14",
+      "logoUrl": "https://via.placeholder.com/200x150?text=DecoCenter",
+      "name": "DecoCenter",
+      "description": "Acabamentos e decoração para construção e reforma.",
+      "level": 0,
+      "category": "construction"
+    },
+    {
+      "storeId": "15",
+      "logoUrl": "https://via.placeholder.com/200x150?text=Construmax",
+      "name": "Construmax",
+      "description": "Soluções completas para construções residenciais e comerciais.",
+      "level": 0,
+      "category": "construction"
+    }
+  ]
+}

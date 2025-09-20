@@ -1,0 +1,35 @@
+/* 
+  * Incorpora a Página Estilos de Elementos
+*/
+@import url("/assets/css/global/global.css");
+
+@import url("./main.css");
+@import url("./section-one.css");
+@import url("./section-two.css");
+@import url("./dialog.css");
+
+/* 
+  * Classes gerais da página
+*/
+
+.paid {
+  background-color: #29bf12 !important;
+}
+
+.owing {
+  background-color: #fde74c !important;
+}
+
+/* 
+  * Configurações padrões
+*/
+
+body {
+  padding: 3rem;
+
+  gap: 3rem;
+  display: flex;
+  flex-direction: column;
+
+  background-color: var(--bottom);
+}

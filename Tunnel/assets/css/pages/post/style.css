@@ -1,0 +1,122 @@
+main {
+  gap: 2rem;
+  display: flex;
+  padding: 0 2rem;
+  flex-direction: column;
+}
+
+/* Seções
+-----------------------------------------------------------------------------------------------------------------------------*/
+
+/** Descrição */
+
+
+
+/** ->Entradas */
+
+section#inputs {
+  padding: 3rem 2rem;
+  border-radius: 3rem;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+form#input-fields {
+  gap: 1rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+fieldset.fields {
+  border: none;
+  flex-direction: column;
+  display: flex;
+}
+
+fieldset.fields:focus-within label {
+  padding: 0;
+  transform: translateY(-.5rem);
+}
+
+/* <-Campos de texto */
+
+label.text-labels {
+  font-size: 2rem;
+  /* padding: 0 2rem; */
+  user-select: none;
+  font-weight: bolder;
+  pointer-events: none;
+  transform: translateY(4.5rem);
+  transition: all 350ms ease-out;
+}
+
+input.text-fields {
+  padding: 2rem;
+  font-size: 1.8rem;
+  border-radius: 1rem;
+  color: var(--color-base);
+  transition: border 350ms ease;
+  border: .2rem solid transparent;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+input.border-error {
+  border: .2rem solid rgb(255, 50, 50) !important;
+}
+
+/* <- Campos de selecionar */
+
+fieldset.fields-to-select {
+  gap: 2rem;
+  margin-top: 2.2rem;
+  flex-direction: row;
+  justify-content: center;
+}
+
+div.select {
+  gap: 1rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+label.select-labels {
+  font-size: 2rem;
+  font-weight: bolder;
+}
+
+select.selection-options {
+  height: 62px;
+  padding: 1rem;
+  font-size: 1.6rem;
+  border-radius: 1rem;
+  transition: all 350ms ease;
+  border: 0.2rem solid transparent;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+option[value="undefined"] {
+  color: black;
+}
+
+select.selection-options:focus {
+  border: 0.2rem solid black;
+}
+
+/* -> Enviar formulário */
+
+fieldset.send-button {
+  display: flex;
+  margin-top: 2.2rem;
+  flex-direction: column;
+}
+
+button[type="submit"] {
+  height: 62px;
+  color: black;
+  font-size: 1.6rem;
+  border-radius: 1rem;
+  font-weight: bolder;
+  text-transform: uppercase;
+  background-color: rgba(0, 0, 0, 0.3);
+}

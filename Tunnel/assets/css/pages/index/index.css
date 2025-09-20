@@ -1,0 +1,273 @@
+@import url("/assets/css/global/global.css");
+
+body {
+  padding: 0;
+  align-items: center;
+}
+
+section {
+  width: 100%;
+  padding: 2rem;
+}
+
+h2.section-title {
+  padding: 1rem 0;
+}
+
+a.access-links {
+  color: initial;
+  text-decoration: none;
+}
+
+/* Cabeçalho
+-----------------------------------------------------------------------------------------------------------------------------*/
+
+header {
+  width: 100%;
+  max-height: 140px;
+}
+
+/* Conteúdo
+-----------------------------------------------------------------------------------------------------------------------------*/
+
+main {
+  width: 100%;
+  max-width: 102.4rem;
+}
+
+/* Secção de pesquisa
+-----------------------------------------------------------------------------------------------------------------------------*/
+
+/* ==Campo digitando== */
+div#search-bar {
+  gap: 1rem;
+  height: 5rem;
+  width: inherit;
+  padding: 0.5rem;
+  border: 0.1rem solid gray;
+}
+
+input#name-music {
+  width: 100%;
+  height: 100%;
+  flex-grow: 8;
+  font-size: 1.6rem;
+  padding-left: 1rem;
+
+  background-color: transparent;
+}
+
+button#find-music {
+  width: 5rem;
+  flex-grow: 2;
+  background-color: gray;
+}
+
+/* ==Resultado da pesquisa==*/
+ul#searchResults {
+  height: 0;
+  gap: 0.5rem;
+  width: inherit;
+  overflow: hidden;
+  overflow-y: auto;
+  border: 0.1rem solid transparent;
+  transition: height 450ms ease-out;
+}
+
+ul.searchResults-show {
+  height: 25rem !important;
+  padding: 2rem !important;
+  border: 0.1rem solid gray !important;
+  border-top: none !important;
+}
+
+li.search-item {
+  gap: 0.5rem;
+  height: 6rem;
+  width: inherit;
+  max-width: 100%;
+  min-height: 6rem;
+  overflow: hidden;
+  padding-bottom: 0.5rem;
+  justify-content: space-between;
+  border-bottom: 0.1rem solid gray;
+}
+
+li.search-item:last-child {
+  border: none;
+}
+
+div.details-search {
+  max-width: 100%;
+  text-transform: capitalize;
+}
+
+h3.title-music-search {
+  flex-grow: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+p.description-search {
+  flex-grow: 1;
+}
+
+/* Seção de histórico
+-----------------------------------------------------------------------------------------------------------------------------*/
+
+section#to-listen {
+  padding: 2rem 0;
+}
+
+section#to-listen h2 {
+  padding: 1rem 2rem;
+}
+
+ul#seen-before {
+  gap: 1rem;
+  width: 100%;
+  display: flex;
+  overflow-x: auto;
+  padding: 0 2rem;
+  flex-flow: nowrap row;
+}
+
+li.music-heard,
+li.music-heard-undefined {
+  gap: 0.5rem;
+  height: 18rem;
+  padding: 1rem;
+  max-width: 45%;
+  cursor: pointer;
+  min-width: 17rem;
+  border: 0.1rem solid gray;
+  justify-content: space-between;
+}
+
+li.music-heard-undefined p {
+  text-align: center;
+}
+
+div.thumbnail {
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  border-radius: 1rem;
+  align-items: center;
+  justify-content: center;
+  border: .1rem solid #0B151C;
+}
+
+i.click-play {
+  position: absolute;
+  font-size: 4rem;
+}
+
+h3.title-music {
+  flex-grow: 1;
+  overflow: auto;
+  text-transform: capitalize;
+}
+
+button#discover {
+  flex-grow: 1;
+  color: white;
+  background: gray;
+  min-height: 4.55rem;
+  max-height: 5.05rem;
+}
+
+/* Seção agendados da semana
+-----------------------------------------------------------------------------------------------------------------------------*/
+
+p#nameOfTheWeek {
+  text-align: left;
+  padding: 0.5rem 0;
+}
+
+p#nameOfTheWeek::first-letter {
+  text-transform: uppercase;
+}
+
+ul#playback-week {
+  gap: 2rem;
+}
+
+li.play-item,
+li.play-item-undefined {
+  gap: 0.5rem;
+  width: 100%;
+  padding: 2rem;
+  min-height: 9.2rem;
+  max-width: 38.5rem;
+  border: 0.1rem solid gray;
+  justify-content: space-between;
+}
+
+a.child {
+  order: 1;
+}
+
+a.young {
+  order: 2;
+}
+
+a.madam {
+  order: 3;
+}
+
+div.details-play {
+  gap: 0.5rem;
+  flex-grow: 2;
+  justify-content: space-between;
+}
+
+p.description {
+  flex-grow: 1;
+  text-transform: capitalize;
+}
+
+li.play-item-undefined p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+li.play-item-undefined a {
+  flex-grow: 1;
+  color: white;
+  background: gray;
+  min-height: 4.55rem;
+  max-height: 5.05rem;
+}
+
+div.button-rotate {
+  flex-grow: 1;
+  min-width: 9rem;
+}
+
+button.rotate,
+button.create {
+  width: 100%;
+  height: 100%;
+  color: white;
+  background: gray;
+}
+
+/* Outras guias
+-----------------------------------------------------------------------------------------------------------------------------*/
+
+div#new-tab-button {
+  gap: 1rem;
+}
+
+button.guide-buttons {
+  width: 100%;
+  height: 5rem;
+  color: white;
+  background: gray;
+  border-radius: 2rem;
+  border-bottom: 0.5rem solid rgb(95, 95, 95);
+}
+

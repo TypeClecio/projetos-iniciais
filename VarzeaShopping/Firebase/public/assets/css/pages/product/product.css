@@ -1,0 +1,300 @@
+@import url("./desktop.css");
+@import url("./mobile.css");
+
+body {
+  gap: 1.5rem;
+  display: flex;
+  flex-direction: column;
+
+  background-color: var(--bottom);
+}
+
+/*
+  Cabeçalho
+*/
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100vw;
+
+  background-color: var(--container3);
+  box-shadow: 0 0.2rem 0.5rem -0.3rem var(--shadow);
+}
+
+header h1 {
+  color: var(--text);
+  transition: text-shadow 200ms ease;
+}
+
+header h1:hover {
+  text-shadow: 0 0 0.4rem var(--bottom);
+}
+
+/*
+  Corpo
+*/
+
+main {
+  width: 100vw;
+
+  gap: 0.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+/*
+  Informações da página
+*/
+
+div#page-information {
+  display: flex;
+}
+
+div#amount span {
+  font-size: 1.6rem;
+}
+
+/*
+  Artigo
+*/
+
+article#product-article {
+  min-height: 50rem;
+
+  gap: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+article#product-article::-webkit-scrollbar {
+  width: 10px !important;
+  display: block !important;
+}
+
+div#no-product {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+div#no-product span {
+  font-size: 2rem;
+  font-weight: bolder;
+}
+
+div#no-product a {
+  font-size: 1.6rem;
+  color: var(--text4);
+}
+
+div#no-product a:visited {
+  color: var(--text4);
+}
+
+section#product {
+  display: flex;
+}
+
+/*
+  Imagens do produto
+*/
+
+div#images {
+  gap: 3rem;
+  display: flex;
+}
+
+ul#other-images {
+  gap: 1rem;
+  display: flex;
+
+  overflow: auto;
+  max-height: 30rem;
+}
+
+ul#other-images li {
+  width: 7rem;
+  height: 7rem;
+  min-width: 7rem;
+  min-height: 7rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  border-radius: 0.5rem;
+  background-color: var(--container2);
+}
+
+/*
+  Informações do produto
+*/
+
+div#features {
+  gap: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+div#product-title,
+ul#list-of-features li {
+  display: flex;
+  flex-direction: column;
+}
+
+ul#list-of-features {
+  gap: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+span.feature-title {
+  line-height: 1.1;
+  font-weight: 400;
+  color: var(--text2);
+}
+
+h6.product-features {
+  line-height: 1.1;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/*
+  Secção de interesse
+*/
+
+section#interested {
+  width: 100%;
+  display: flex;
+}
+
+button#interest-button {
+  color: var(--text);
+  border-radius: 1rem;
+  background-color: var(--container3);
+}
+
+button#interest-button::after {
+  top: 0;
+  left: 0;
+  width: 25rem;
+  height: 3rem;
+  transform: translate(2.5rem, -3.5rem);
+
+  display: block;
+  position: absolute;
+
+  /* content: attr(data-amount); */
+
+  font-weight: 400;
+  color: var(--text2);
+  border-radius: 1rem;
+  background-color: var(--container2);
+}
+
+/*
+  Especificações
+*/
+
+section#specifications {
+  gap: 0.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+section#specifications h3,
+ul#specification-list {
+  width: 100%;
+}
+
+section#specifications h3 {
+  font-weight: 400;
+  font-size: 2rem;
+  text-indent: 2rem;
+}
+
+ul#specification-list {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+
+  max-height: 25rem;
+
+  padding: 2rem;
+  border-radius: 1rem;
+  border: 0.05rem solid var(--text2);
+}
+
+ul#specification-list li {
+  gap: 2rem;
+  display: flex;
+  align-items: center;
+
+  height: 2.3rem;
+}
+
+ul#specification-list li span {
+  height: 100%;
+  display: flex;
+  align-items: center;
+
+  font-size: 2rem;
+  color: var(--text3);
+  text-transform: capitalize;
+}
+
+ul#specification-list li span:first-child {
+  min-width: 20rem;
+  font-weight: 400;
+}
+
+ul#specification-list li span:last-child {
+  font-weight: 600;
+  color: var(--dark);
+  text-transform: uppercase;
+}
+
+/*
+  Rodapé
+*/
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 2rem;
+  margin-top: 2rem;
+}
+
+div#copy {
+  display: flex;
+}
+
+div#copy p {
+  display: flex;
+  align-items: center;
+}
+
+div#copy p img {
+  width: 3rem;
+  height: 3rem;
+
+  user-select: none;
+  pointer-events: none;
+}
+
+div#copy p a {
+  color: var(--container3);
+}
+
+div#copy p a:visited {
+  color: var(--container3);
+}

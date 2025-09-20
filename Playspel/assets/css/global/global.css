@@ -1,0 +1,6 @@
+/* IMPORTAR ESTE ARQUIVO NO ARQUIVO DE CADA PÁGINA */
+
+@import url("./elements.css");
+@import url("./fonts.css");
+@import url("./normalize.css");
+@import url("./variables.css");

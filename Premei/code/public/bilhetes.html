@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>RifaSe | Bilhetes</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/assets/image/global/favicon.png" type="image/png" />
+
+    <!-- Icons -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="./assets/css/pages/bilhetes/styles.css" />
+  </head>
+  <body>
+    <header id="header-root"></header>
+
+    <main>
+      <section id="resumo-pagina">
+        <div class="conteudo-bilhete">
+          <p class="titulo-conteudo-bilhete">Total de bilhetes</p>
+          <span id="total-bilhetes">0</span>
+        </div>
+
+        <div id="mais-info-bilhete" class="conteudo-bilhete">
+          <div class="mais-info-bilhete">
+            <p class="titulo-conteudo-bilhete">Restantes</p>
+            <span id="restantes-bilhetes">0</span>
+          </div>
+
+          <div class="mais-info-bilhete">
+            <p class="titulo-conteudo-bilhete">Vendidos</p>
+            <span id="vendidos-bilhetes">0</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="resumo-bilhetes">
+        <div id="filters">
+          <h2 class="title-secao">Números restantes</h2>
+
+          <!-- <button id="button-filter">
+            <i class="fa-solid fa-filter"></i>
+          </button> -->
+        </div>
+
+        <ul id="lista-de-bilhetes-restantes" class="mais-grade"></ul>
+      </section>
+
+      <section id="resumo-escolha">
+        <div id="escolha-de-bilhetes">
+          <h3>Bilhetes</h3>
+
+          <ul id="bilhetes-escolhidos"></ul>
+        </div>
+
+        <button id="book-tickets">
+          <i class="fa-solid fa-arrow-right-long"></i>
+        </button>
+      </section>
+    </main>
+
+    <dialog id="sell-dialogue">
+      <button id="fechar">Fechar</button>
+
+      <div id="informacoes">
+        <div id="selecionados">
+          <p class="division-title">Bilhetes</p>
+
+          <ul id="selected-tickets"></ul>
+        </div>
+
+        <form id="form">
+          <label class="division-title" for="buyer-is-name">
+            Nome comprador
+          </label>
+
+          <input
+            type="text"
+            id="buyer-is-name"
+            placeholder="Digite..."
+            required
+          />
+        </form>
+
+        <div id="conclusoes">
+          <div id="valores">
+            <p class="division-title">Valor total:</p>
+            <p id="total-value">R$ 0,00</p>
+          </div>
+
+          <button id="complete-sale" type="submit">Concluir</button>
+        </div>
+
+        <!-- <div id="existencia" class="not-visible">
+          <p>Nome já existe!</p>
+          <button id="salvar-mesmo-assim">Comprou mais</button>
+        </div> -->
+      </div>
+    </dialog>
+
+    <script
+      type="module"
+      src="/assets/js/pages/bilhetes/scripts.js"
+      defer
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+/* AJUSTES PARA TODOS OS NAVEGADORES */
+@import url("../../global/global.css");
+
+/* CÓDIGO EM PARTES */
+@import url("./partials/barra-de-navegacao.css");
+@import url("./partials/lista-de-musicas.css");
+@import url("./partials/conteudo-principal.css");
+@import url("./partials/midia-atual.css");

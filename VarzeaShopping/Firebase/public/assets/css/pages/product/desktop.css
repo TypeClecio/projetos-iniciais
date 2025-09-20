@@ -1,0 +1,169 @@
+@media screen and (min-width: 481px) {
+  /*
+    Cabeçalho
+  */
+
+  header {
+    height: 10rem;
+  }
+
+  header h1 {
+    font-size: 3rem;
+  }
+
+  /*
+    Principal
+  */
+
+  main {
+    align-items: center;
+    padding-bottom: 5rem;
+  }
+
+  /*
+    Informações da página
+  */
+
+  div#page-information {
+    width: 120rem;
+    padding: 0 2rem;
+    justify-content: space-between;
+  }
+
+  div#amount span {
+    text-shadow: 0 0.2rem 0.5rem var(--shadow);
+  }
+
+  div#amount span:first-child {
+    padding-right: 1rem;
+    margin-right: 0.5rem;
+    /* border-right: 0.2rem solid var(--shadow); */
+  }
+
+  /*
+    Artigo produto
+  */
+
+  article#product-article {
+    width: 120rem;
+    padding: 3.2rem;
+
+    align-items: center;
+
+    border-radius: 1rem;
+    border: 0.05rem solid #b4b4b4;
+    background-color: var(--container);
+    box-shadow: 0.2rem 0.4rem 0.4rem -0.2rem var(--shadow);
+  }
+
+  section#product {
+    gap: 8rem;
+    width: 105rem;
+    flex-direction: row;
+  }
+
+  /*
+    Imagens do produto
+  */
+
+  div#images {
+    flex-direction: row;
+  }
+
+  div#main-image {
+    width: 30rem;
+    height: 35rem;
+
+    border-radius: 1rem;
+  }
+
+  ul#other-images {
+    flex-direction: column;
+  }
+
+  /*
+    Informações do produto
+  */
+
+  div#features {
+    max-height: 35rem;
+  }
+
+  div#product-title h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.1;
+  }
+
+  ul#list-of-features {
+    flex-wrap: wrap;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    max-width: 54.5rem;
+    max-height: 30rem;
+  }
+
+  ul#list-of-features li {
+    width: 50%;
+  }
+
+  span.feature-title {
+    font-size: 1.6rem;
+  }
+
+  h6.product-features {
+    font-size: 2rem;
+  }
+
+  /*
+    Secção de interesse
+  */
+
+  section#interested {
+    justify-content: center;
+  }
+
+  button#interest-button {
+    width: 30rem;
+    height: 6rem;
+
+    font-size: 2rem;
+    font-weight: 600;
+
+    position: relative;
+    transition: background 150ms ease;
+  }
+
+  button#interest-button:hover {
+    background-color: var(--container4);
+  }
+
+  /* MAIS A BAIXO */
+
+  section#interested,
+  section#specifications {
+    width: 105rem;
+  }
+
+  /*
+    Rodapé
+  */
+
+  footer {
+    width: 120rem;
+
+    border-radius: 1rem;
+    border: 0.05rem solid #b4b4b4;
+    background-color: var(--container);
+    box-shadow: 0.2rem 0.4rem 0.4rem -0.2rem var(--shadow);
+  }
+
+  div#copy {
+    gap: 1rem;
+
+    font-size: 2rem;
+    align-items: center;
+  }
+}

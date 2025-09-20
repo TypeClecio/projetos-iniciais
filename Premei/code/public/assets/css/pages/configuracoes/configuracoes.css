@@ -1,0 +1,136 @@
+@import url("/assets/css/global/global.css");
+
+body {
+  padding: 3rem;
+
+  gap: 2rem;
+  display: flex;
+  flex-direction: column;
+
+  background-color: #0e151c;
+}
+
+div#cabecalho {
+  padding: 1rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  color: var(--light);
+}
+
+div#cabecalho a, div#cabecalho a:visited {
+  color: var(--text);
+}
+
+/*  */
+
+h2 {
+  padding: 2rem 0;
+
+  font-weight: 400;
+  text-align: center;
+}
+
+h2, form {
+  color: var(--text);
+}
+
+form {
+  gap: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+form div {
+  gap: .5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  padding: 1rem 2rem;
+
+  font-size: 1.8rem;
+  border-radius: 1rem;
+  background-color: var(--light);
+
+  text-transform: capitalize;
+}
+
+div#limpar-memoria {
+  color: var(--text);
+  margin-top: 5rem;
+  
+  display: flex;
+  flex-direction: column;
+}
+
+button#limpar-local-storage {
+  padding: 2rem;
+
+  color: #0e151c;
+  font-size: 1.6rem;
+  border-radius: .4rem;
+  background: var(--second);
+}
+
+button#definir-configuracoes {
+  padding: 2rem;
+
+  font-size: 1.6rem;
+  color: var(--text);
+  border-radius: .4rem;
+  background: var(--third);
+}
+
+dailog {
+  top: 0;
+  left: 0;
+  z-index: 3;
+  position: fixed;
+
+  width: 100vw;
+  height: 100vh;
+  padding: 3rem;
+  
+  gap: 2rem;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: center;
+
+  color: var(--text);
+  background-color: #0e151cf3;
+  backdrop-filter: blur(1.2px);
+}
+
+dailog p {
+  font-size: 2rem;
+  color: var(--second);
+}
+
+dailog div {
+  gap: 2rem;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+dailog div button {
+  width: 50%;
+  height: 5rem;
+
+  font-weight: 600;
+  font-size: 1.8rem;
+  border-radius: .5rem;
+}
+
+button#excluir-dados {
+  background-color: var(--second);
+}
+
+button#fazer-nada {
+  background-color: var(--third);
+}

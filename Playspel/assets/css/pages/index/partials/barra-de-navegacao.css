@@ -1,0 +1,75 @@
+/* SEÇÃO DE FERRAMENTAS */
+
+aside#principal-navegacao {
+  top: 0;
+  left: 0;
+  z-index: 4;
+  width: 150px;
+  height: 100vh;
+  padding: 20px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  position: absolute;
+  background-color: var(--branco-descolorido);
+}
+
+/* ==> ARTIGO COM BOTÕES DE NAVEGAÇÃO
+---------------------------------------------------------------------------------------------------------------------------- */
+
+article#botoes-de-navegacao {
+  gap: 50px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+div.botao-de-navegacao {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  position: relative;
+  align-items: center;
+  border-radius: 10px;
+  justify-content: center;
+  transition: background 200ms ease-out;
+}
+
+div.botao-de-navegacao:hover {
+  background-color: var(--branco-descolorido);
+}
+
+div.botao-de-navegacao::before {
+  bottom: 0;
+  content: "";
+  width: 50px;
+  height: 4px;
+  display: block;
+  position: absolute;
+  border-radius: 2px;
+  transform: translate(0, 25px);
+  background: var(--branco-descolorido);
+}
+
+div.botao-de-navegacao:first-child:before {
+  display: none;
+}
+
+div.botao-de-navegacao:last-child:before {
+  display: none;
+}
+
+div.botao-de-navegacao button {
+  width: 100%;
+  height: 100%;
+}
+
+div.botao-de-navegacao img {
+  width: 60px;
+  cursor: pointer;
+}
+
+/* ---ICONE DA PAGINA--- */
+div#icone-da-pagina {
+  border-radius: 15px;
+  background-color: var(--branco-descolorido);
+}

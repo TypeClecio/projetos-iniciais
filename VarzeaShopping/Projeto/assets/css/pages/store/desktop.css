@@ -1,0 +1,98 @@
+@media screen and (width >= 481px) {
+  body {
+    padding: 0 2rem;
+    padding-top: 5rem;
+  }
+
+  /*! Container principal */
+  #content {
+    gap: 4rem;
+    max-width: 120rem;
+  }
+
+  /*! Cabeçalho */
+  #store-banner {
+    height: 15rem;
+    line-height: 15rem;
+  }
+
+  #store-description {
+    text-align: center;
+  }
+
+  /*! Corpo */
+  main {
+    gap: 3rem;
+  }
+  
+  /*! Categorias */
+  nav {
+    display: flex;
+    max-width: 80rem;
+  }
+
+  #all-categories {
+    padding: 1rem 0;
+  }
+
+  #all-categories button {
+    height: 3.5rem;
+    min-width: 12rem;
+
+    cursor: pointer;
+
+    border-radius: .8rem;
+    border: .1 solid var(--border);
+    box-shadow: 0 .1rem .2rem var(--shadow);
+    transition: background-color 300ms ease;
+  }
+
+  .button-in-unselected-category {
+    color: var(--text4);
+    background-color: var(--container);
+  }
+
+  .button-in-selected-category {
+    color: var(--text);
+    background-color: var(--container3);
+  }
+
+  .button-in-unselected-category:hover {
+    color: var(--text);
+    background-color: var(--container3);
+  }
+
+  /*! Produtos */
+  #all-products {
+    gap: 1rem;
+    justify-content: center;
+  }
+
+  .product-card {
+    height: 31rem;
+    min-width: 25rem;
+    max-width: 25rem;
+
+    padding: 1.5rem;
+
+    border-radius: .8rem;
+    box-shadow: 0 .4rem .6rem var(--shadow);
+    transition: transform 200ms ease, box-shadow 200ms ease;
+  }
+
+  .product-name {
+    font-size: 1.8rem;
+  }
+
+  .product-price {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: var(--text4);
+  }
+}
+
+@media screen and (width < 840px) {
+  .card-product {
+    min-width: calc(33.3% - 2rem);
+  }
+}

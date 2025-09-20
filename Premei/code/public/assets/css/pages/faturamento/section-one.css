@@ -1,0 +1,92 @@
+section#panel {
+  padding: 2rem;
+
+  gap: 2rem;
+  display: flex;
+  flex-direction: column;
+
+  border-radius: 1rem;
+  background: linear-gradient(127deg, var(--third), var(--second));
+}
+
+/* 
+  * Linha de pagamento
+*/
+
+div#receiving-line {
+  gap: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+div#receiving-line i.fa-wallet {
+  flex-grow: 1;
+  font-size: 2rem;
+  color: #0e151c;
+  text-align: center;
+}
+
+div#line-payment {
+  height: 1.2rem;
+  flex-grow: 20;
+
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 0.1rem solid #0e151c;
+}
+
+div#line-payment span#received {
+  width: 0%;
+  height: 100%;
+
+  display: block;
+  border-radius: 0 1rem 1rem 0;
+  box-shadow: 0.5rem 0 5px var(--shadow);
+}
+
+/*
+  * Valores calculados
+*/
+
+div#valores-calculados {
+  gap: 1rem;
+  display: flex;
+}
+
+div#conclusoes {
+  flex: 1;
+  gap: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+div#conclusoes p {
+  gap: 0.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+span.titulo-de-calculo {
+  color: #0e151c;
+  font-size: 1.4rem;
+}
+
+span#total-received,
+span#total-due {
+  font-size: 2.4rem;
+  color: var(--text);
+}
+
+div#valor-faturado {
+  flex: 1;
+  gap: 1rem;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+
+span#total-revenue {
+  font-size: 2.8rem;
+  color: var(--text);
+}

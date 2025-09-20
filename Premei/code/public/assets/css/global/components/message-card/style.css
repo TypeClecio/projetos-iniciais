@@ -1,0 +1,46 @@
+/*
+  * Cartão de Mensagem
+  * Mostra ao usuario alterações
+*/
+
+div#message-card {
+  top: 0;
+  left: 0;
+  width: 90vw;
+  z-index: 999;
+  padding: 2rem;
+  position: fixed;
+
+  transform: translate(5vw, -100%);
+
+  font-size: 1.8rem;
+  color: var(--text);
+  border-radius: .8rem;
+  background-color: #29BF12;
+  box-shadow: 0 0 7px var(--first);
+
+  /* Movimento do cartão */
+  animation: toBottom 2000ms forwards ease-out;
+}
+
+.warn {
+  color: var(--bottom) !important;
+  background-color: var(--second) !important;
+}
+
+/* Movimento do cartão */
+@keyframes toBottom {
+  0% {
+    transform: translate(5vw, -100%);
+  } 20% {
+    transform: translate(5vw, 3vh);
+  } 90% {
+    transform: translate(5vw, 3vh);
+    opacity: 1;
+  } 95% {
+    opacity: 0;
+  } 100% {
+    opacity: 0;
+    transform: translate(5vw, 3vh);
+  }
+}

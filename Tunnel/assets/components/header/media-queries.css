@@ -1,0 +1,5 @@
+@media screen and (max-width: 80rem) {
+  div#find {
+    width: 50%;
+  }
+}

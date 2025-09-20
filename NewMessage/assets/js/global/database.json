@@ -1,0 +1,18 @@
+[
+  [
+    "clecio",
+    "lucas",
+    "pedro"
+  ],
+  {
+    "pedro": {
+      "message": "Me chamo Pedro em que posso ajudar?"
+    },
+    "clecio": {
+      "message": "Meu nome é Clécio, prazer em te conhecer."
+    },
+    "default": {
+      "message": "Inicie a conversa com um 'Olá'"
+    }
+  }
+]

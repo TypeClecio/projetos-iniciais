@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  line-height: 1;
+  box-sizing: border-box;
+  font-family: "Poppins", "Open Sans", sans-serif;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  margin: 0 auto;
+  
+  width: 100vw;
+  max-width: 41.4rem;
+  
+  font-size: 1.6rem;
+}
+
+button,
+[type="submit"] {
+  border: none;
+  cursor: pointer;
+  user-select: none;
+  background-color: transparent;
+}
+
+input, dialog {
+  border: none;
+}
+
+img,
+iframe {
+  max-width: 100%;
+  object-fit: cover;
+}
+
+ul {
+  list-style: none;
+}
+
+iframe {
+  width: 100%;
+  border: none;
+  max-height: 100%;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+a:visited {
+  color: black;
+}
+
+/*
+  * Modificar elementos somente por Atributo
+*/
+
+[open] {
+  display: flex !important;
+}

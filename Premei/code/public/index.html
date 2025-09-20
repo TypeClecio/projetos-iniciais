@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <title>Premei</title>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./favicon.ico" type="image/ico" />
+
+    <!-- Icons -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="./assets/css/pages/index/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div id="info-page">
+        <img id="logo-brand" src="./assets/image/global/logo.png" alt="logo" />
+
+        <h1 id="brand">Premei</h1>
+
+        <label id="menu" for="toggle-menu">
+          <i class="fa-solid fa-bars-staggered"></i>
+
+          <input type="checkbox" id="toggle-menu" />
+
+          <nav id="menu-items">
+            <ul>
+              <li>
+                <i class="fa-solid fa-sun"></i>
+                Claro
+              </li>
+
+              <li>
+                <a href="/configuracoes.html">
+                  <i class="fa-solid fa-gear"></i>
+                  Ajustes
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </label>
+      </div>
+
+      <div id="information-raffle">
+        <p>Título da rifa</p>
+      </div>
+    </header>
+
+    <section id="all-pages">
+      <article class="displays" id="billing">
+        <div class="more-info">
+          <div class="displays-header">
+            <i class="fa-solid fa-landmark"></i>
+            <span>Faturamento</span>
+          </div>
+          <span class="value">R$ 0,00</span>
+        </div>
+
+        <a href="/faturamento.html">
+          <p class="flow">
+            <span>Visualizar</span>
+            <i class="fa-solid fa-arrow-right-long"></i>
+          </p>
+        </a>
+      </article>
+
+      <article class="displays" id="ticket">
+        <div class="more-info">
+          <div class="displays-header">
+            <i class="fa-solid fa-box-archive"></i>
+            <span>Bilhetes</span>
+          </div>
+          <span class="value">100/100</span>
+        </div>
+
+        <a href="/bilhetes.html">
+          <p class="flow">
+            <span>Visualizar</span>
+            <i class="fa-solid fa-arrow-right-long"></i>
+          </p>
+        </a>
+      </article>
+
+      <article class="displays" id="sortition">
+        <div class="more-info">
+          <div class="displays-header">
+            <i class="fa-solid fa-award"></i>
+            <span>Sorteio</span>
+          </div>
+
+          <span class="value">Nulo</span>
+        </div>
+
+        <a href="/">
+          <p class="flow">
+            <span>Visualizar</span>
+            <i class="fa-solid fa-arrow-right-long"></i>
+          </p>
+        </a>
+      </article>
+    </section>
+
+    <script
+      type="module"
+      src="/assets/js/pages/index/scripts.js"
+      defer
+    ></script>
+  </body>
+</html>

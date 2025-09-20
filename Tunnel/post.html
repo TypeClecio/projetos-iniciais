@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <title>Tunnel | Adicionar ao banco</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/pages/post/post.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+
+    <main>
+      <section id="page-description">
+        <h1>Base de dados</h1>
+
+        <p>Por favor, forneça detalhes específicos sobre o louvor, incluindo o link, nome da musica, tipo e departamento que usara o louvor. Agradeço pela contribuição.</p>
+      </section>
+
+      <section id="inputs">
+        <form id="input-fields" method="dialog">
+          <fieldset class="fields">
+            <label for="link" class="text-labels">Cole o link</label>
+            <input type="url" name="link" id="link" class="text-fields" required />
+          </fieldset>
+
+          <fieldset class="fields">
+            <label for="title" class="text-labels">Nome da música</label>
+        
+            <input type="text" name="title" id="title" class="text-fields" required />
+          </fieldset>
+
+          <fieldset class="fields fields-to-select">
+            <div class="select">
+              <label for="type" class="select-labels">Tipo</label>
+
+              <select name="type" id="type" class="selection-options" required >
+                <option value="undefined">
+                  <i class="fa-solid fa-caret-down"></i>
+                  Escolher
+                </option>
+                <option value="playback">Playback</option>
+                <option value="music">Música</option>
+            </select>
+            </div>
+
+            <div class="select">
+              <label for="department" class="select-labels">Departamento</label>
+
+              <select name="department" id="department" class="selection-options" required >
+                <option value="undefined">
+                  <i class="fa-solid fa-caret-down"></i>
+                  Escolher
+                </option>
+                <option value="child">Crianças</option>
+                <option value="young">Jovens</option>
+                <option value="madam">Senhoras</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <fieldset class="fields send-button">
+            <button type="submit">Enviar</button>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+    
+    <script src="./assets/js/pages/post/post.js" type="module" defer></script>
+  </body>
+</html>

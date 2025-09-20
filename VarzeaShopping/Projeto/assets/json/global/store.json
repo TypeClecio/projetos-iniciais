@@ -1,0 +1,55 @@
+{
+  "storeId": "",
+  "ownerId": "",
+  "name": "",
+  "slogan": "",
+  "bannerUrl": "",
+  "logoUrl": "",
+  "category": "",
+  "level": "",
+  "contactInfo": {
+    "physicalAddress": {
+      "street": "",
+      "number": "",
+      "neighborhood": "",
+      "referencePoint": ""
+    },
+    "phone": "",
+    "socialMedia": {
+      "instagram": "",
+      "facebook": "",
+      "whatsapp": ""
+    }
+  },
+  "operatingHours": {
+    "sunday": [
+      { "open": "", "close": "" },
+      { "open": "", "close": "" }
+    ],
+    "monday": [
+      { "open": "", "close": "" },
+      { "open": "", "close": "" }
+    ],
+    "tuesday": [
+      { "open": "", "close": "" },
+      { "open": "", "close": "" }
+    ],
+    "wednesday": [
+      { "open": "", "close": "" },
+      { "open": "", "close": "" }
+    ],
+    "thursday": [
+      { "open": "", "close": "" },
+      { "open": "", "close": "" }
+    ],
+    "friday": [
+      { "open": "", "close": "" },
+      { "open": "", "close": "" }
+    ],
+    "saturday": [
+      { "open": "", "close": "" },
+      { "open": "", "close": "" }
+    ]
+  },
+  "description": ""
+}

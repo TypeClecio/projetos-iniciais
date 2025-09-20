@@ -1,0 +1,25 @@
+/* TODAS AS VARIAVEIS DO SISTEMA */
+
+:root {
+  /* SISTEMA DE CORES */
+  --cor1: #1c274c;
+
+  /* CORES MODIFICADAS */
+  --preto: #0e151c;
+  --branco: #ebf1f5;
+  --cinza: #b1b8c0;
+  --laranja: #ff4700;
+  --azul: #2a60ff;
+  --azul-escuro: #1c274c;
+  --verde: #00fd8f;
+  --branco-descolorido: rgba(255, 255, 255, 0.2);
+
+  /* TAMANHOS GLOBAIS */
+  --texto-princial: 8em;
+
+  /* FAMÍLIA DE FONTE */
+  --fonte1: "Poppins";
+  --fonte2: "Bangers";
+  --fonte3: "Diphylleia";
+  --fonte4: "Open Sans";
+}

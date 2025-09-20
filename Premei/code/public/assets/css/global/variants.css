@@ -1,0 +1,17 @@
+:root {
+  --first: #272727;
+  --second: #fed766;
+  --third: #009fb7;
+  --fourth: #696773;
+  --fifth: #eff1f3;
+
+  --text: #ffffff;
+  --border: #dddddd;
+  --shadow: #0000001a;
+  --bottom: #0e151c;
+  
+  --dark: #272727;
+  --light: #ededed;
+  
+  font-size: 10px;
+}

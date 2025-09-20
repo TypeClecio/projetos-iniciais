@@ -1,0 +1,145 @@
+@import url("/assets/css/global/global.css");
+@import url("./media-queries.css");
+
+body {
+  overflow: hidden !important;
+}
+
+article#navigation {
+  width: 100%;
+  display: flex;
+  margin: 0 auto;
+  padding: 0 2rem;
+  margin-top: 2rem;
+  user-select: none;
+  max-width: 102.4rem;
+  flex-direction: column;
+}
+
+/* --------------------- */
+
+div#links {
+  gap: 1rem;
+  z-index: 1;
+  width: 100%;
+  height: 6rem;
+  display: flex;
+  padding: 0 2rem;
+  align-items: center;
+  border-radius: 2rem;
+  background-color: #c0c6cc;
+  justify-content: space-between;
+}
+
+/* --------------------- */
+
+div#brand {
+  flex-grow: 1;
+  height: 4.5rem;
+  min-width: 5rem;
+  text-align: center;
+  line-height: 4.5rem;
+}
+
+/* --------------------- */
+
+div#find {
+  flex-grow: 4;
+  display: flex;
+  height: 4.5rem;
+  max-width: 60rem;
+  max-height: 4.5rem;
+  border-radius: 0.6rem;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #eaf5ff;
+}
+
+a#open-search {
+  height: 100%;
+  cursor: text;
+  display: flex;
+  color: gray;
+  padding: 0 1rem;
+  text-decoration: none;
+  flex-direction: column;
+  justify-content: center;
+}
+
+p#song-title {
+  overflow: hidden;
+  font-size: 1.6rem;
+  white-space: nowrap;
+}
+
+/* --------------------- */
+
+div#tabs {
+  flex-grow: 1;
+  height: 4.5rem;
+  display: block;
+  min-width: 5rem;
+  position: relative;
+  line-height: 4.5rem;
+}
+
+label#for-open {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  cursor: pointer;
+  align-items: center;
+  flex-direction: column;
+}
+
+i#click-menu {
+  font-size: 1.6rem;
+  text-align: center;
+}
+
+input#open-menu {
+  display: none;
+}
+
+input#open-menu:checked ~ nav#menu {
+  display: block;
+}
+
+nav#menu {
+  right: 0;
+  z-index: 2;
+  top: 5.75rem;
+  display: none;
+  overflow: hidden;
+  position: absolute;
+  border-radius: 2rem;
+  background-color: var(--color-base);
+  box-shadow: 0 0 0.5rem -0.1rem #4b4e52;
+}
+
+ul {
+  display: flex;
+  flex-direction: row;
+}
+
+li {
+  flex-grow: 1;
+  height: 5rem;
+  display: flex;
+  cursor: pointer;
+  padding: 0 2rem;
+  align-items: center;
+}
+
+li:hover {
+  background-color: #c0c6cc;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+li:hover a {
+  color: white;
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#3287f6" />
+
+    <title>VarzeaShopping</title>
+
+    <link rel="stylesheet" href="./assets/css/pages/product/product.css" />
+    <link rel="stylesheet" href="./assets/css/global/global.css" />
+  </head>
+  <body>
+    <header>
+      <a href="/">
+        <h1>VarzeaShopping</h1>
+      </a>
+    </header>
+
+    <main>
+      <!-- Informações da Página -->
+      <div id="page-information">
+        <div id="amount">
+          <span id="visitors"></span>
+          <span id="interested"></span>
+        </div>
+        <div id="product-id">
+          <span></span>
+        </div>
+      </div>
+
+      <!-- Secção do Produto -->
+      <article id="product-article">
+        <section id="product">
+          <!-- Imagens do Produto -->
+          <div id="images">
+            <div id="main-image">
+              <img
+                id="product-image"
+                src=""
+                alt="Imagem Principal do Produto"
+              />
+            </div>
+            <ul id="other-images">
+              <!-- As imagens adicionais serão preenchidas dinamicamente -->
+            </ul>
+          </div>
+
+          <!-- Características do Produto -->
+          <div id="features">
+            <div id="product-title">
+              <span class="feature-title">Produto</span>
+              <h2 id="product-name">Nome do Produto</h2>
+            </div>
+            <ul id="list-of-features">
+              <li>
+                <span class="feature-title">Preço</span>
+                <h6 class="product-features" id="product-price"></h6>
+              </li>
+              <li>
+                <span class="feature-title">Condições</span>
+                <h6 class="product-features" id="product-condition"></h6>
+              </li>
+              <li>
+                <span class="feature-title">Categoria</span>
+                <h6 class="product-features" id="product-category"></h6>
+              </li>
+              <li>
+                <span class="feature-title">Em estoque</span>
+                <h6 class="product-features" id="product-stock"></h6>
+              </li>
+              <li>
+                <span class="feature-title">Localização</span>
+                <h6 class="product-features" id="product-location"></h6>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Botão de Interesse -->
+        <section id="interested">
+          <a id="interest-link" title="Saiba mais" >
+            <button id="interest-button">
+              TENHO INTERESSE
+            </button>
+          </a>
+        </section>
+
+        <!-- Especificações do Produto -->
+        <section id="specifications">
+          <h3>Especificações</h3>
+          <ul id="specification-list">
+            <!-- Lista de especificações preenchida dinamicamente -->
+          </ul>
+        </section>
+      </article>
+
+      <!-- Rodapé com Direitos Autorais -->
+      <footer>
+        <div id="copy">
+          <!-- · -->
+          <span>&copy;2024 - VarzeaShopping</span>
+          
+          <p>
+            <span>Desenvolvido por</span>
+            
+            <img
+              src="https://firebasestorage.googleapis.com/v0/b/varzea-shopping.firebasestorage.app/o/System%2FImage%2FIcons%2Finstagram-icon.png?alt=media&token=7a9198a1-4e9f-4ce0-b5b5-b0c3ccaba0aa"
+              alt="Instagram"
+            />
+
+            <a href="https://www.instagram.com/cleciodrt/" target="_blank"
+              >@cleciodrt</a
+            >
+          </p>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Script para Carregar Dados do Produto -->
+    <script
+      src="./assets/js/pages/product/product.js"
+      type="module"
+      defer
+    ></script>
+  </body>
+</html>

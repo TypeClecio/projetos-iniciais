@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>New Message | Chat</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="/assets/css/global/global.css" />
+    <link rel="stylesheet" href="/assets/css/pages/chat/chat.css" />
+  </head>
+  <body>
+    <main id="app">
+      <header>
+        <a href="index.html" rel="noopener noreferrer">
+          <button id="return-index">&lt; Início</button>
+        </a>
+
+        <p id="connected-width">Clécio</p>
+      </header>
+
+      <section id="information">
+        <p id="message-received">Erro, não foi possível receber a mensgem.</p>
+
+        <div id="field-send">
+          <form id="form-message" method="get">
+            <input
+              type="text"
+              name="my-message"
+              id="my-message"
+              placeholder="Digitar..."
+            />
+            <input type="submit" id="send-message-text" value="Enviar" />
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/assets/js/pages/chat/chat.js"></script>
+  </body>
+</html>

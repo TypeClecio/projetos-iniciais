@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Montese | Playback</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/assets/css/pages/index/index.css" />
+  </head>
+  <body>
+    <!-- BARRA DE NAVEGAÇÃO -->
+    <aside id="principal-navegacao">
+      <article id="botoes-de-navegacao">
+        <div id="icone-da-pagina" class="botao-de-navegacao"></div>
+
+        <div id="botao-inicial" class="botao-de-navegacao">
+          <button id="voltar-ao-inicio">
+            <img
+              src="./assets/image/global/vetores/inicio.svg"
+              title="Tela inicial"
+              alt="Tela inicial"
+            />
+          </button>
+        </div>
+
+        <div id="botao-todas-as-musicas" class="botao-de-navegacao">
+          <button id="todas-as-musicas">
+            <img
+              src="./assets/image/global/vetores/musica.svg"
+              title="Todas as músicas"
+              alt="Todas as músicas"
+            />
+          </button>
+        </div>
+
+        <div id="botao-configuracoes" class="botao-de-navegacao">
+          <button id="configuracoes">
+            <img
+              src="./assets/image/global/vetores/configuracoes.svg"
+              title="Acessar configuracoes"
+              alt="Acessar configurações"
+            />
+          </button>
+        </div>
+      </article>
+    </aside>
+
+    <!-- LISTA DE MÚSICAS -->
+    <article id="lista-de-faixas" ativo>
+      <section id="album-de-faixas">
+        <h5 id="titulo-secao-de-faixas">A SEGUIR</h5>
+
+        <ul id="faixas-disponiveis">
+          <li class="faixa-na-lista">
+            <!-- USAR O CDN DE IMAGENS -->
+            <img
+              src="./assets/image/global/paisagens/montanhas-1.webp"
+              alt=""
+              class="capa-da-faixa"
+            />
+
+            <div class="informacoes-da-faixa">
+              <h6 class="nome-da-faixa">Yeshua</h6>
+
+              <button class="executar-faixa">OUVIR</button>
+            </div>
+          </li>
+
+          <li class="faixa-na-lista">
+            <img
+              src="./assets/image/global/paisagens/oceano.webp"
+              alt=""
+              class="capa-da-faixa"
+            />
+
+            <div class="informacoes-da-faixa">
+              <h6 class="nome-da-faixa">Oceans</h6>
+
+              <button class="executar-faixa">OUVIR</button>
+            </div>
+          </li>
+
+          <li class="faixa-na-lista">
+            <img
+              src="./assets/image/global/paisagens/estrelas-no-ceu.webp"
+              alt=""
+              class="capa-da-faixa"
+            />
+
+            <div class="informacoes-da-faixa">
+              <h6 class="nome-da-faixa">So will i</h6>
+
+              <button class="executar-faixa">OUVIR</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </article>
+
+    <!-- ONDE O PLAYER E CONTROLES ESTARÃO -->
+    <main id="controles-player">
+      <article id="informacoes-faixa-atual">
+        <section id="nome-da-faixa">
+          <h1 id="faixa-atual">yeshua</h1>
+        </section>
+
+        <section id="ferramentas-faixa">
+          <div id="progresso-da-faixa">
+            <div id="barra-de-progresso">
+              <span id="linha-do-tempo"></span>
+
+              <span id="linha-de-fundo"></span>
+            </div>
+
+            <div id="cronometro-da-faixa">
+              <span id="tempo-de-execucao">00:00:00</span>
+            </div>
+          </div>
+
+          <div id="botoes-controle-faixa">
+            <button id="toca-faixa" class="botao-controle">
+              <img
+                src="./assets/image/pages/index/vetores/tocar.svg"
+                title="Tocar"
+                alt="Tocar"
+              />
+            </button>
+
+            <button id="pausa-faixa" class="botao-controle">
+              <img
+                src="./assets/image/pages/index/vetores/pausar.svg"
+                title="Pausar"
+                alt="Pausar"
+              />
+            </button>
+
+            <button id="reinicia-faixa" class="botao-controle">
+              <img
+                src="./assets/image/pages/index/vetores/reiniciar.svg"
+                title="Reiniciar"
+                alt="Reiniciar"
+              />
+            </button>
+
+            <button id="proxima-faixa" class="botao-controle">
+              <img
+                src="./assets/image/pages/index/vetores/proxima.svg"
+                title="Próxima"
+                alt="Próxima"
+              />
+            </button>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <!-- MÍDIA ATUAL -->
+    <article id="artigo-midia">
+      <section id="tocando-midia">
+        <video id="midia-atual">
+          <source
+            src="./assets/videos/fundo-musical/oceans.mp4"
+            type="video/mp4"
+          />
+          Mídia não suportada.
+        </video>
+      </section>
+    </article>
+
+    <script src="./assets/js/pages/index/index.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+header#header-root {
+  gap: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+a#return-link {
+  display: inline;
+  padding: 0.5rem 0;
+  align-self: flex-start;
+}
+
+a#return-link button {
+  width: 3rem;
+  height: 3rem;
+
+  color: #8c8c8c;
+  font-size: 2.4rem;
+  border-radius: 100%;
+}
+
+button#return-page {
+  color: var(--text);
+}
+
+div#header-details {
+  gap: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+div#header-details h1 {
+  font-size: 2.8rem;
+  color: var(--text);
+  text-transform: capitalize;
+}
+
+div#header-details span {
+  color: #8c8c8c;
+}

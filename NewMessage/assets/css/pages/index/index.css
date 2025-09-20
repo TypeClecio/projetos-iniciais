@@ -1,0 +1,75 @@
+body {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+main#app {
+  gap: 50px;
+  width: 100%;
+  display: flex;
+  max-width: 500px;
+  flex-direction: column;
+}
+
+header {
+  height: 40px;
+  display: flex;
+  padding: 0 20px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+span#user-connected {
+  text-decoration: underline;
+  text-transform: capitalize;
+}
+
+button#log-out {
+  padding: 5px 10px;
+  border-radius: 10px;
+  text-transform: uppercase;
+  background-color: aliceblue;
+}
+
+div#connect-outher-user {
+  width: 100%;
+}
+
+input#name-outher-user {
+  padding: 15px;
+  width: inherit;
+  border: 1px solid gray;
+}
+
+ul#list-outher-users {
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+li.item-list-user {
+  gap: 10px;
+  display: flex;
+  padding: 10px;
+  cursor: pointer;
+  user-select: none;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+span.number-user {
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  border-radius: 100%;
+  border: 1px solid gray;
+}
+
+p.user-name {
+  text-decoration: underline;
+  text-transform: capitalize;
+}

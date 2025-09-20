@@ -1,0 +1,185 @@
+@media screen and (width < 480px) {
+  /*
+    Cabeçalho
+  */
+
+  header {
+    height: 7rem;
+  }
+
+  header h1 {
+    font-size: 2.4rem;
+  }
+
+  /*
+    Informações da página
+  */
+
+  div#page-information {
+    order: 1;
+
+    width: 100vw;
+
+    padding: 2rem;
+    /* margin: 0 2rem;
+    border: 0.05rem solid var(--text2); */
+
+    width: 100vw;
+    flex-direction: column;
+  }
+
+  div#amount {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  /*
+    Corpo
+  */
+
+  main {
+    justify-content: space-between;
+  }
+
+  /*
+    Artigo produto
+  */
+
+  article#product-article {
+    order: 0;
+
+    width: 100%;
+    padding: 2rem;
+    /* height: calc(100vh - 24.5rem); */
+
+    overflow: auto;
+  }
+
+  section#product {
+    gap: 3rem;
+    width: 100%;
+    flex-direction: column;
+  }
+
+  /*
+    Imagens do produto
+  */
+
+  div#images {
+    flex-direction: column;
+  }
+
+  div#main-image {
+    height: 35rem;
+
+    display: flex;
+    justify-content: center;
+
+    overflow: hidden;
+    border-radius: 1rem;
+  }
+
+  ul#other-images {
+    flex-direction: row;
+  }
+
+  /*
+    Informações do produto
+  */
+
+  div#product-title h2 {
+    font-weight: 600;
+    line-height: 1.1;
+    font-size: 1.8rem;
+  }
+
+  ul#list-of-features li {
+    width: 100%;
+  }
+
+  span.feature-title {
+    font-size: 1.4rem;
+  }
+
+  h6.product-features {
+    font-size: 1.8rem;
+  }
+
+  /*
+    Secção de interesse
+  */
+
+  a#interest-link {
+    width: 100%;
+  }
+
+  button#interest-button {
+    width: 100%;
+    height: 6rem;
+
+    font-weight: 600;
+    font-size: 1.8rem;
+  }
+
+  /*
+    Especificações
+  */
+
+  section#specifications {
+    gap: 2rem;
+  }
+
+  section#specifications h3 {
+    font-weight: 500;
+    font-size: 1.6rem;
+    border-bottom: 0.1rem solid var(--dark);
+  }
+  
+  ul#specification-list {
+    padding-bottom: 1rem;
+    /* border-bottom: 0.1rem solid var(--dark); */
+  }
+
+  ul#specification-list li {
+    border-radius: 0.5rem;
+  }
+
+  ul#specification-list li span {
+    min-height: 3rem;
+    font-weight: 400;
+    font-size: 1.6rem;
+  }
+
+  ul#specification-list li span:first-child {
+    padding: 0 1rem;
+    min-width: 15rem;
+  }
+
+  ul#specification-list li:nth-child(odd) {
+    background-color: #b4b4b4;
+  }
+
+  /*
+    Rodapé
+  */
+
+  footer {
+    order: 2;
+    background-color: var(--container);
+  }
+
+  div#copy {
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+
+    line-height: 1;
+    font-size: 1.8rem;
+  }
+
+  span.details-copy {
+    display: none;
+  }
+
+}

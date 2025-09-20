@@ -1,0 +1,75 @@
+/*
+  * Atributos globais para a secção
+*/
+
+[selected] {
+  background-color: var(--second) !important;
+}
+
+section#resumo-bilhetes {
+  gap: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+div#filters {
+  gap: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h2.title-secao {
+  gap: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  font-weight: 400;
+  color: var(--text);
+}
+
+h2.title-secao i.fa-solid {
+  color: #fed766;
+}
+
+button#button-filter {
+  border-radius: 1rem;
+  padding: 0.7rem 1.5rem;
+  background-color: var(--light);
+}
+
+button#button-filter i.fa-solid {
+  color: var(--bottom);
+}
+
+ul#lista-de-bilhetes-restantes {
+  gap: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+
+  overflow: auto;
+  padding-bottom: 17rem;
+}
+
+ul#lista-de-bilhetes-restantes li {
+  color: var(--bottom);
+  background-color: var(--light);
+}
+
+li.bilhete-restante {
+  height: 4rem;
+  width: calc(100% / 4 - 0.75rem);
+
+  overflow: hidden;
+  border-radius: 1rem;
+}
+
+li.bilhete-restante button {
+  width: 100%;
+  height: 100%;
+
+  font-size: 2rem;
+  line-height: 4rem;
+  text-align: center;
+}

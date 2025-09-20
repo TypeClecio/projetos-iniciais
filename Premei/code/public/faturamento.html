@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Premei | Faturamento</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/assets/image/global/favicon.png" type="image/png" />
+
+    <!-- Icons -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="./assets/css/pages/faturamento/styles.css" />
+  </head>
+  <body>
+    <header id="header-root"></header>
+
+    <main>
+      <section id="panel">
+        <!-- <div id="receiving-line">
+          <i class="fa-solid fa-wallet"></i>
+
+          <div id="line-payment" class="owing">
+            <span id="received" class="paid"></span>
+          </div>
+        </div> -->
+
+        <div id="valores-calculados">
+          <div id="conclusoes">
+            <p>
+              <span class="titulo-de-calculo">Recebido</span>
+              <span id="total-received">0,00</span>
+            </p>
+
+            <p>
+              <span class="titulo-de-calculo">Devido</span>
+              <span id="total-due">0,00</span>
+            </p>
+          </div>
+
+          <div id="valor-faturado">
+            <span class="titulo-de-calculo">Valor total</span>
+            <span id="total-revenue">0,00</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="sales-summary">
+        <h2>Todas as vendas</h2>
+
+        <ul id="sales-list"></ul>
+      </section>
+    </main>
+
+    <dialog id="dialog-changes">
+      <button id="close-dialog">Fechar</button>
+
+      <div id="content-dialog">
+        <div id="information-buyer">
+          <label for="name">Comprador:</label>
+          <input type="text" id="name" placeholder="Digite..." />
+        </div>
+
+        <div id="tickets-purchased">
+          <p>Bilhetes:</p>
+
+          <ul id="tickets-list"></ul>
+        </div>
+
+        <div id="change-payment">
+          <p>Estado de pagamento:</p>
+
+          <div id="payment-buttons">
+            <button id="paid">Pago</button>
+            <button id="owing">Devendo</button>
+          </div>
+        </div>
+
+        <div id="delete-sale">
+          <p>Deseja excluir:</p>
+
+          <button id="button-delete">Excluir</button>
+        </div>
+      </div>
+
+      <button id="complete-changes">Salvar alterações</button>
+    </dialog>
+
+    <script
+      type="module"
+      src="/assets/js/pages/faturamento/scripts.js"
+      defer
+    ></script>
+  </body>
+</html>

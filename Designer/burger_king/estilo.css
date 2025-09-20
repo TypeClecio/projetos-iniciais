@@ -1,0 +1,162 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Titan+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sansita&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Sansita';
+  box-sizing: border-box;
+}
+
+img {
+  width: 200px;
+}
+
+ul {
+  list-style: none;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 1230px;
+  background-color: #f5ebdd;
+}
+
+section {
+  gap: 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.titulos {
+  margin-top: 50px;
+  font-size: 40px;
+}
+
+.titulos ul {
+  width: 550px;
+  display: flex;
+  color: #e50001;
+  flex-direction: column;
+}
+
+.titulos li:nth-child(1n+2) {
+  text-align: center;
+}
+
+#menu {
+  font-weight: 100;
+}
+
+#king {
+  font-size: 110px;
+  font-weight: bolder;
+  text-shadow: 3px 4px 0px black;
+}
+
+#normal {
+  color: #541d10;
+}
+
+/* --------------------------------------------------------------------------------------------------------------------------*/
+
+.hamburguer {
+  display: flex;
+  height: 450px;
+  align-items: center;
+}
+
+.hamburguer:after {
+  content: '6,99£';
+  height: 300px;
+  width: 300px;
+  z-index: -5;
+  color: white;
+  border-radius: 100%;
+  position: absolute;
+  background: #e50001;
+  translate: 600px -50px;
+  text-align: center;
+  font-size: 90px;
+  line-height: 300px;
+  font-family: 'Titan one';
+}
+
+.hamburguer ul {
+  display: flex;
+}
+
+.sanduiche img {
+  width: 300px;
+}
+
+.batata img {
+  width: 300px;
+  translate: 0 100px;
+}
+
+.esquerda {
+  width: 100px;
+  z-index: -1;
+  translate: -150px 0;
+}
+
+.direita {
+  z-index: -1;
+  translate: 150px 0;
+}
+
+.refri img {
+  width: 250px;
+}
+
+.es {
+  z-index: -1;
+  translate: 160px -50px;
+}
+
+.dr {
+  z-index: -1;
+  translate: -160px -50px;
+}
+
+.espaco {
+  
+}
+
+/* --------------------------------------------------------------------------------------------------------------------------*/
+
+.marca {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.marca img {
+  width: 100px;
+  bottom: 50px;
+  position: absolute;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

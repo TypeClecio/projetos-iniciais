@@ -1,0 +1,13 @@
+@import url("/assets/css/global/global.css");
+
+@import url("./header.css");
+@import url("./sections.css");
+@import url("./displays.css");
+
+body {
+  padding-bottom: 5rem;
+  
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bottom);
+}

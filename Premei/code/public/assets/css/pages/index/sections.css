@@ -1,0 +1,12 @@
+section#all-pages {
+  padding: 0 3rem;
+  margin-top: 5rem;
+
+  gap: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+p.titulo-secao i.fa-solid {
+  color: var(--third);
+}

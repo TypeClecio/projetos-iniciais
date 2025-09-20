@@ -1,0 +1,76 @@
+section#sales-summary {
+  gap: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+section#sales-summary h2 {
+  gap: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  font-weight: 400;
+  color: var(--text);
+}
+
+section#sales-summary h2 i.fa-solid {
+  color: #fed766;
+}
+
+ul#sales-list {
+  gap: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+li.sale {
+  padding: 2rem;
+
+  display: flex;
+  flex-direction: column;
+
+  border-radius: 1rem;
+}
+
+li.sale > * {
+  user-select: none;
+  pointer-events: none;
+}
+
+li.sale h3.buyer {
+  width: 100%;
+
+  font-size: 2rem;
+  font-weight: 600;
+  overflow-y: hidden;
+  white-space: nowrap;
+  line-height: initial;
+  text-overflow: ellipsis;
+  text-transform: capitalize;
+}
+
+li.sale p.sales-information {
+  display: flex;
+  font-size: 1.8rem;
+  justify-content: space-between;
+}
+
+li.sale ul.tickets-sold {
+  margin-top: 2rem;
+
+  gap: 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+li.sale ul.tickets-sold li {
+  width: 4rem;
+  height: 3rem;
+
+  line-height: 3rem;
+  color: var(--text);
+  text-align: center;
+  border-radius: 0.8rem;
+  background-color: #0e151c;
+}
